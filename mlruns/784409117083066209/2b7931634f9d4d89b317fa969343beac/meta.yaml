@@ -1,0 +1,15 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/2b7931634f9d4d89b317fa969343beac/artifacts
+end_time: 1761631945240
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 2b7931634f9d4d89b317fa969343beac
+run_name: enchanting-loon-847
+run_uuid: 2b7931634f9d4d89b317fa969343beac
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761631901194
+status: 4
+tags: []
+user_id: shohan

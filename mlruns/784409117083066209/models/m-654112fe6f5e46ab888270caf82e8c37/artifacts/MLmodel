@@ -1,0 +1,25 @@
+artifact_path: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/models/m-654112fe6f5e46ab888270caf82e8c37/artifacts
+flavors:
+  openai:
+    code: null
+    data: model.yaml
+    openai_version: 2.6.1
+  python_function:
+    data: model.yaml
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.openai
+    python_version: 3.12.3
+is_signature_from_type_hint: false
+mlflow_version: 3.4.0
+model_id: m-654112fe6f5e46ab888270caf82e8c37
+model_uuid: m-654112fe6f5e46ab888270caf82e8c37
+prompts: null
+run_id: 26b66a05778e4195978bd35a59453604
+signature:
+  inputs: '[{"type": "string", "required": true}]'
+  outputs: '[{"type": "string", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-28 03:34:08.298343'

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/2bfe266651b04fe6971339553972d48b/artifacts
+end_time: 1761628622455
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 2bfe266651b04fe6971339553972d48b
+run_name: auspicious-colt-21
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761628617618
+status: 4
+tags: []
+user_id: shohan

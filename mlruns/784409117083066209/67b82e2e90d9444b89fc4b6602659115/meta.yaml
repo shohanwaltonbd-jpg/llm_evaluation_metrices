@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/67b82e2e90d9444b89fc4b6602659115/artifacts
+end_time: 1761628813013
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 67b82e2e90d9444b89fc4b6602659115
+run_name: nosy-gnat-280
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761628804850
+status: 4
+tags: []
+user_id: shohan

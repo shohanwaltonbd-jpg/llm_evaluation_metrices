@@ -1,0 +1,16 @@
+execution_duration_ms: 10865
+request_preview: '{"messages": [{"role": "system", "content": "Answer the following
+  question in two sentences"}, {"role": "user", "content": "What is MLflow?"}], "model":
+  "gpt-4o-mini"}'
+request_time: '2025-10-28T04:30:51.561Z'
+response_preview: MLflow is an open-source platform designed to manage the machine
+  learning lifecycle, which includes tracking experiments, packaging code into reproducible
+  runs, and sharing and deploying models. It provides tools for tracking experiments,
+  managing models, and automating workflows, making it easier for data scientists
+  and ML engineers to collaborate and improve productivity.
+state: OK
+trace_id: tr-be5b7cb76a162c4383f98feb654ab5af
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT

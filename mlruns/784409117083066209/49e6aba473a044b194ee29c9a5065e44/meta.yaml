@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/49e6aba473a044b194ee29c9a5065e44/artifacts
+end_time: 1761623623162
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 49e6aba473a044b194ee29c9a5065e44
+run_name: bittersweet-mule-403
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761623592190
+status: 3
+tags: []
+user_id: shohan

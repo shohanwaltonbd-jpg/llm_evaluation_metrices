@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/d45827d6934a48deb858f7bd92a51d93/artifacts
+end_time: 1761628644447
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: d45827d6934a48deb858f7bd92a51d93
+run_name: handsome-bee-557
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761628644427
+status: 4
+tags: []
+user_id: shohan

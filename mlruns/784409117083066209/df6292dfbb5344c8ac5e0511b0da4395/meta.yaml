@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/df6292dfbb5344c8ac5e0511b0da4395/artifacts
+end_time: 1761622085746
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: df6292dfbb5344c8ac5e0511b0da4395
+run_name: stately-snail-743
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761622085436
+status: 4
+tags: []
+user_id: shohan

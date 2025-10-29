@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/995684cf4c6f4d949f5827ce4596b17f/artifacts
+end_time: 1761622337278
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 995684cf4c6f4d949f5827ce4596b17f
+run_name: abundant-fox-388
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761622318372
+status: 3
+tags: []
+user_id: shohan

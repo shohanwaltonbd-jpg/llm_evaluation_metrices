@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/3819f40ea1224201b4f9823923300f19/artifacts
+end_time: 1761623449591
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 3819f40ea1224201b4f9823923300f19
+run_name: trusting-snipe-14
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761623428429
+status: 3
+tags: []
+user_id: shohan

@@ -1,0 +1,15 @@
+execution_duration_ms: 3155
+request_preview: '{"messages": [{"role": "system", "content": "Answer the following
+  question in two sentences"}, {"role": "user", "content": "What is Spark?"}], "model":
+  "gpt-4o-mini"}'
+request_time: '2025-10-28T04:17:15.575Z'
+response_preview: Spark is an open-source distributed computing system designed for
+  big data processing and analytics, providing high-level APIs in languages like Scala,
+  Java, Python, and R. It enables the use of in-memory data processing, which significantly
+  speeds up data computation tasks compared to traditional disk-based systems.
+state: OK
+trace_id: tr-6be300c235ded663a7d71df2c385a9be
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT

@@ -1,0 +1,10 @@
+execution_duration_ms: 5764
+request_preview: What is MLflow?
+request_time: '2025-10-28T05:20:07.245Z'
+response_preview: ''
+state: ERROR
+trace_id: tr-efc0af8db374aac4b9d69ad0a5e04acb
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT

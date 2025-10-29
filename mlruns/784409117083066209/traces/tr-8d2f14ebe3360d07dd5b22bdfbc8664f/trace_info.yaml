@@ -1,0 +1,23 @@
+execution_duration_ms: 2073
+request_preview: '{"messages": [{"role": "system", "content": "Answer the following
+  question in two sentences"}, {"role": "user", "content": "What is Spark?"}], "model":
+  "gpt-4o-mini"}'
+request_time: '2025-10-28T03:50:34.264Z'
+response_preview: '{"id": "chatcmpl-CVV18VLK1PdKrSxvjJnQz1b5wTFYq", "choices": [{"finish_reason":
+  "stop", "index": 0, "logprobs": null, "message": {"content": "Apache Spark is an
+  open-source, distributed computing system designed for fast processing of large-scale
+  data sets. It provides an interface for programming entire clusters with implicit
+  data parallelism and fault tolerance, allowing for tasks such as data analysis,
+  machine learning, and streaming.", "refusal": null, "role": "assistant", "annotations":
+  [], "audio": null, "function_call": null, "tool_calls": null}}], "created": 1761623434,
+  "model": "gpt-4o-mini-2024-07-18", "object": "chat.completion", "service_tier":
+  "default", "system_fingerprint": "fp_51db84afab", "usage": {"completion_tokens":
+  51, "prompt_tokens": 22, "total_tokens": 73, "completion_tokens_details": {"accepted_prediction_tokens":
+  0, "audio_tokens": 0, "reasoning_tokens": 0, "rejected_prediction_tokens": 0}, "prompt_tokens_details":
+  {"audio_tokens": 0, "cached_tokens": 0}}}'
+state: OK
+trace_id: tr-8d2f14ebe3360d07dd5b22bdfbc8664f
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT

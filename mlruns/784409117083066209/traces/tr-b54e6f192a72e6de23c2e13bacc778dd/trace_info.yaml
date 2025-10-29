@@ -1,0 +1,22 @@
+execution_duration_ms: 3573
+request_preview: '{"messages": [{"role": "system", "content": "Answer the following
+  question in two sentences"}, {"role": "user", "content": "What is MLflow?"}], "model":
+  "gpt-4o-mini"}'
+request_time: '2025-10-28T03:43:48.840Z'
+response_preview: '{"id": "chatcmpl-CVUucXZZwyFfHirLsvjs8Szp0zcIj", "choices": [{"finish_reason":
+  "stop", "index": 0, "logprobs": null, "message": {"content": "MLflow is an open-source
+  platform designed to manage the machine learning lifecycle, including experimentation,
+  reproducibility, and deployment. It provides tools for tracking experiments, packaging
+  code into reproducible runs, and sharing and deploying models across various environments.",
+  "refusal": null, "role": "assistant", "annotations": [], "audio": null, "function_call":
+  null, "tool_calls": null}}], "created": 1761623030, "model": "gpt-4o-mini-2024-07-18",
+  "object": "chat.completion", "service_tier": "default", "system_fingerprint": "fp_51db84afab",
+  "usage": {"completion_tokens": 47, "prompt_tokens": 23, "total_tokens": 70, "completion_tokens_details":
+  {"accepted_prediction_tokens": 0, "audio_tokens": 0, "reasoning_tokens": 0, "rejected_prediction_tokens":
+  0}, "prompt_tokens_details": {"audio_tokens": 0, "cached_tokens": 0}}}'
+state: OK
+trace_id: tr-b54e6f192a72e6de23c2e13bacc778dd
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT

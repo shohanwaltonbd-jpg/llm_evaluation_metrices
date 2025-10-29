@@ -1,0 +1,15 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/0/38c205bc74e743058b8a5e071974dd25/artifacts
+end_time: 1761644504800
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 38c205bc74e743058b8a5e071974dd25
+run_name: kindly-yak-108
+run_uuid: 38c205bc74e743058b8a5e071974dd25
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761644499565
+status: 4
+tags: []
+user_id: shohan

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/78cf843be8204b6fa5db67b03a2a643c/artifacts
+end_time: 1761627845048
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 78cf843be8204b6fa5db67b03a2a643c
+run_name: dazzling-croc-441
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761627838414
+status: 4
+tags: []
+user_id: shohan

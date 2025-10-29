@@ -1,0 +1,12 @@
+execution_duration_ms: 788
+request_preview: '{"messages": [{"role": "system", "content": "Answer the following
+  question in two sentences"}, {"role": "user", "content": "What is MLflow?"}], "model":
+  "gpt-4o-mini"}'
+request_time: '2025-10-28T03:52:55.279Z'
+response_preview: ''
+state: ERROR
+trace_id: tr-53cc57667b4432e940543b7d7a7b2c0c
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/6e80152b14844c0997f6f3057516e3cc/artifacts
+end_time: 1761624686924
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 6e80152b14844c0997f6f3057516e3cc
+run_name: rogue-asp-679
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761624686906
+status: 4
+tags: []
+user_id: shohan

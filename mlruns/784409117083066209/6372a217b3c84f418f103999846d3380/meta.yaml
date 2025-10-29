@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/6372a217b3c84f418f103999846d3380/artifacts
+end_time: 1761622530898
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 6372a217b3c84f418f103999846d3380
+run_name: silent-shark-776
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761622512460
+status: 3
+tags: []
+user_id: shohan

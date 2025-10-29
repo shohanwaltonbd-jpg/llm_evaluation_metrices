@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/525aeca1213041cda7be9eabf5a274dc/artifacts
+end_time: 1761624872533
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 525aeca1213041cda7be9eabf5a274dc
+run_name: rebellious-wolf-731
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761624872471
+status: 4
+tags: []
+user_id: shohan

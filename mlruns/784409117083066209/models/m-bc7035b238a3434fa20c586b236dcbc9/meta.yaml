@@ -1,0 +1,10 @@
+artifact_location: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/models/m-bc7035b238a3434fa20c586b236dcbc9/artifacts
+creation_timestamp: 1761623640881
+experiment_id: '784409117083066209'
+last_updated_timestamp: 1761623643088
+model_id: m-bc7035b238a3434fa20c586b236dcbc9
+model_type: null
+name: model
+source_run_id: ff58b47a08b0487bb4458e156a123951
+status: 2
+status_message: null

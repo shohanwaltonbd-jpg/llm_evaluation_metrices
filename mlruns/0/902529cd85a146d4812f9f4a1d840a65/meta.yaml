@@ -1,0 +1,15 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/0/902529cd85a146d4812f9f4a1d840a65/artifacts
+end_time: 1761644196104
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 902529cd85a146d4812f9f4a1d840a65
+run_name: mysterious-loon-26
+run_uuid: 902529cd85a146d4812f9f4a1d840a65
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761644196087
+status: 4
+tags: []
+user_id: shohan

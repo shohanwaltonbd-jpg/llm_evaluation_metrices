@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/7cfcd77f1d9b4120b861d9b0afc4a48c/artifacts
+end_time: 1761625892196
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 7cfcd77f1d9b4120b861d9b0afc4a48c
+run_name: handsome-gnat-910
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761625847270
+status: 3
+tags: []
+user_id: shohan

@@ -1,0 +1,8 @@
+digest: f426167b
+name: dataset
+profile: '{"num_rows": 2, "num_elements": 4}'
+schema: '{"mlflow_colspec": [{"type": "string", "name": "inputs", "required": true},
+  {"type": "string", "name": "ground_truth", "required": true}]}'
+source: '{"tags": {"mlflow.user": "shohan", "mlflow.source.name": "test3.py", "mlflow.source.type":
+  "LOCAL", "mlflow.source.git.commit": "97a891f2938090fc6443e876e67494eb151198bc"}}'
+source_type: code

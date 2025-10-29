@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/3f09815b73ba4554866bbeda6d467cf0/artifacts
+end_time: 1761627900640
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 3f09815b73ba4554866bbeda6d467cf0
+run_name: funny-kite-414
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761627896973
+status: 4
+tags: []
+user_id: shohan

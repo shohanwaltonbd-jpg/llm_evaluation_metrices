@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/b0ec1f59b86047d08d8704c20150b826/artifacts
+end_time: 1761628746252
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: b0ec1f59b86047d08d8704c20150b826
+run_name: dapper-wasp-64
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761628740078
+status: 4
+tags: []
+user_id: shohan

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/2d2d9cf893ee407088f06830bd4ef69a/artifacts
+end_time: 1761648871026
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 2d2d9cf893ee407088f06830bd4ef69a
+run_name: receptive-bug-185
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761648796185
+status: 3
+tags: []
+user_id: shohan.waltonbd

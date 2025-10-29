@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/60cc28c22ac0445aade94db4fdd1f298/artifacts
+end_time: 1761627675772
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 60cc28c22ac0445aade94db4fdd1f298
+run_name: nosy-dolphin-55
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761627668755
+status: 4
+tags: []
+user_id: shohan

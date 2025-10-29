@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/f93a22f92eda481bb0d5efb86f283062/artifacts
+end_time: 1761626974013
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: f93a22f92eda481bb0d5efb86f283062
+run_name: carefree-moose-294
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761626969549
+status: 4
+tags: []
+user_id: shohan

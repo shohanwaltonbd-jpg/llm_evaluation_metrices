@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/fc08c0258d5342f5898326bec3b8b558/artifacts
+end_time: 1761628661600
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: fc08c0258d5342f5898326bec3b8b558
+run_name: aged-crane-706
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761628661577
+status: 4
+tags: []
+user_id: shohan

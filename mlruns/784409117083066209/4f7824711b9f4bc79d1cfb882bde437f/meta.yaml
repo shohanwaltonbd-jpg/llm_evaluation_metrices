@@ -1,0 +1,15 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/4f7824711b9f4bc79d1cfb882bde437f/artifacts
+end_time: 1761632019886
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: 4f7824711b9f4bc79d1cfb882bde437f
+run_name: valuable-kite-219
+run_uuid: 4f7824711b9f4bc79d1cfb882bde437f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761632009841
+status: 4
+tags: []
+user_id: shohan

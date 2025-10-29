@@ -1,0 +1,14 @@
+artifact_uri: file:///home/shohan/Downloads/MLFLOW-Gen-AI-main/mlruns/784409117083066209/ff58b47a08b0487bb4458e156a123951/artifacts
+end_time: 1761623663876
+entry_point_name: ''
+experiment_id: '784409117083066209'
+lifecycle_stage: active
+run_id: ff58b47a08b0487bb4458e156a123951
+run_name: bright-squirrel-58
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761623640640
+status: 3
+tags: []
+user_id: shohan

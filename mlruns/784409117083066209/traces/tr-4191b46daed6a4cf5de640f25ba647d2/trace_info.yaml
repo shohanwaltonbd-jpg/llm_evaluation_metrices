@@ -1,0 +1,16 @@
+execution_duration_ms: 2553
+request_preview: '{"messages": [{"role": "system", "content": "Answer the following
+  question in two sentences"}, {"role": "user", "content": "What is Spark?"}], "model":
+  "gpt-4o-mini"}'
+request_time: '2025-10-28T03:43:52.440Z'
+response_preview: Apache Spark is an open-source distributed computing system that
+  provides a fast and general-purpose cluster-computing framework for big data processing.
+  It allows for data processing tasks to be executed in memory, significantly enhancing
+  the speed of data analytics and machine learning applications compared to traditional
+  systems.
+state: OK
+trace_id: tr-4191b46daed6a4cf5de640f25ba647d2
+trace_location:
+  mlflow_experiment:
+    experiment_id: '784409117083066209'
+  type: MLFLOW_EXPERIMENT
